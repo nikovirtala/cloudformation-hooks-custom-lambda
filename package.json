@@ -34,12 +34,12 @@
     "@vitest/coverage-v8": "^5",
     "aws-cdk": "^2",
     "esbuild": "^0.28.2",
-    "projen": "^0.105.24",
+    "projen": "^0.105.34",
     "typescript": "6.0.3",
     "vitest": "^5"
   },
   "dependencies": {
-    "@types/aws-lambda": "^8.10.164",
+    "@types/aws-lambda": "^8.10.165",
     "aws-cdk-lib": "^2.201.0",
     "constructs": "^10.8.1",
     "pino": "^9.14.0"
