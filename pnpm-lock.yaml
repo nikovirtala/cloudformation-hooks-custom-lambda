@@ -25,8 +25,8 @@ importers:
         specifier: ^2.5
         version: 2.6.12
       '@nikovirtala/projen-constructs':
-        specifier: ^0.5.26
-        version: 0.5.26(@mrgrain/cdk-esbuild@5.10.0(aws-cdk-lib@2.279.0(constructs@10.8.1))(constructs@10.8.1))(constructs@10.8.1)(projen@0.105.46(constructs@10.8.1))
+        specifier: ^0.5.27
+        version: 0.5.27(@mrgrain/cdk-esbuild@5.10.0(aws-cdk-lib@2.279.0(constructs@10.8.1))(constructs@10.8.1))(constructs@10.8.1)(projen@0.105.47(constructs@10.8.1))
       '@types/node':
         specifier: ^26
         version: 26.6.12
@@ -40,8 +40,8 @@ importers:
         specifier: ^0.28.2
         version: 0.28.2
       projen:
-        specifier: ^0.105.46
-        version: 0.105.46(constructs@10.8.1)
+        specifier: ^0.105.47
+        version: 0.105.47(constructs@10.8.1)
       typescript:
         specifier: 6.0.3
         version: 6.0.3
@@ -326,13 +326,13 @@ packages:
       aws-cdk-lib: ^2.51.0
       constructs: ^10.5.0
 
-  '@nikovirtala/projen-constructs@0.5.26':
-    resolution: {integrity: sha512-ci7PtwfL1f4rNSP4eb+JHMF5yQBvaR+o3zK4lzSzaqAcZWKrlgR3WhCfWlG5/DcACwTlywFOnZel6jNcHBM/LQ==}
+  '@nikovirtala/projen-constructs@0.5.27':
+    resolution: {integrity: sha512-B6X2huQJGCgKo/mBqh1YSuKdHXoRWYXYZecnxpz1BtzFGE0KyWWHstlzO+YrfNnHyBdcPJ0vSFqcTTd0y8AE2A==}
     engines: {node: '>= 26.13.1'}
     peerDependencies:
       '@mrgrain/cdk-esbuild': ^5.10.0
       constructs: ^10.8.1
-      projen: ^0.105.46
+      projen: ^0.105.47
     bundledDependencies:
       - '@mrgrain/jsii-struct-builder'
       - case
@@ -683,8 +683,8 @@ packages:
   process-warning@5.0.0:
     resolution: {integrity: sha512-a39t9ApHNx2L4+HBnQKqxxHNs1r7KF+Intd8Q/g1bUh6q0WIp9voPXJ/x0j+ZL45KF1pJd9+q2jLIRMfvEshkA==}
 
-  projen@0.105.46:
-    resolution: {integrity: sha512-FZuGs9btt+aftZ2OSM+oGfy+vjikDdxiDaN7MRS2Eu6eyVHLzhuqkxEJ6/Ukvdr4Gu2MDZjQ0iVEr/EnZD6J6w==}
+  projen@0.105.47:
+    resolution: {integrity: sha512-ECqMcnhjOvYIwRrsaBTMxwrEMbN9XugtNpoc4foKkO+iwptwtKuwf1SmsKKZgOLUpz0C8c8WUmcNTe0pJostUw==}
     engines: {node: '>= 22.13.0'}
     hasBin: true
     peerDependencies:
@@ -1017,11 +1017,11 @@ snapshots:
     optionalDependencies:
       esbuild: 0.28.2
 
-  '@nikovirtala/projen-constructs@0.5.26(@mrgrain/cdk-esbuild@5.10.0(aws-cdk-lib@2.279.0(constructs@10.8.1))(constructs@10.8.1))(constructs@10.8.1)(projen@0.105.46(constructs@10.8.1))':
+  '@nikovirtala/projen-constructs@0.5.27(@mrgrain/cdk-esbuild@5.10.0(aws-cdk-lib@2.279.0(constructs@10.8.1))(constructs@10.8.1))(constructs@10.8.1)(projen@0.105.47(constructs@10.8.1))':
     dependencies:
       '@mrgrain/cdk-esbuild': 5.10.0(aws-cdk-lib@2.279.0(constructs@10.8.1))(constructs@10.8.1)
       constructs: 10.8.1
-      projen: 0.105.46(constructs@10.8.1)
+      projen: 0.105.47(constructs@10.8.1)
 
   '@oxc-project/types@0.156.0': {}
 
@@ -1286,7 +1286,7 @@ snapshots:
 
   process-warning@5.0.0: {}
 
-  projen@0.105.46(constructs@10.8.1):
+  projen@0.105.47(constructs@10.8.1):
     dependencies:
       constructs: 10.8.1
 
